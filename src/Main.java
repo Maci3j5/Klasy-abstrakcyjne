@@ -7,12 +7,11 @@ void main() {
     dog.makeSound();
 
     Kalkulator calc = new Kalkulator();
-    System.out.println(calc.dodaj(8,5));
-    int suma = calc.dodaj(8,5);
+    System.out.println(calc.dodaj(8, 5));
+    int suma = calc.dodaj(8, 5);
     System.out.println(suma);
 
     System.out.println(StaticKalkulator.dodaj(5, 8));
-
 
 
 //    Zadanie 1 — Samochody i koszt przejazdu (abstrakcja + static)
@@ -105,15 +104,23 @@ void main() {
     System.out.println(oilChange.description());
     System.out.println(brakePadsChange.description());
 
-    System.out.println("\nTotal of invoices is " + InvoiceUtils.sumAll(services));
+    System.out.println("\nThe total of invoices is " + InvoiceUtils.sumAll(services));
 
+    System.out.println("\nZad 3:\n");
 
+    SpeedingTicket ticket1 = new SpeedingTicket("Adrian", 1000);
 
+    ParkingTicket ticket2 = new ParkingTicket("Maciej", 400);
 
+    System.out.println(ticket1.info());
+    System.out.println(ticket2.info());
 
+    System.out.println();
 
-
+    System.out.println(TicketRules.isHighFine(ticket1));
+    System.out.println(TicketRules.isHighFine(ticket2));
 
 
 
 }
+
